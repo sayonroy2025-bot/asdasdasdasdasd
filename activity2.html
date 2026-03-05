@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<body>
+    <h2>js error handling</h2>
+    <p> this example demonstrates how to use <b>catch</b> to display and error.</p>
+    <p id="error_message"></p>
+    <script>
+        try {
+            alert("welcome guest!");
+        }
+        catch (err) {
+            document.getElementById("error_message").innerHTML = err.message;
+        }
+    </script>
+    </body>
+    </html>
